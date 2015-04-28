@@ -1,1 +1,1 @@
-Welcome to the Quirofano wiki!
+1. [Guía de inicio rápido](https://github.com/antsanch/Quirofano/wiki/Gu%C3%ADa-de-inicio-rápido)
