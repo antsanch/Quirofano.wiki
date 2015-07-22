@@ -1,3 +1,5 @@
+**Para correr el proyecto**
+
 1. Clonar el repositorio  
 `git clone https://github.com/antsanch/Quirofano`
 
@@ -25,4 +27,8 @@
 9. Crear usuario  
 `php symfony guard:create-user nombre contraseña`
 
-*Si hay problemas con que fronend_dev.php no puede abrir el archivo para hacer logs entonces hay que darle un `chmod 777` a la carpeta log.*
+**Tips**
+
+1. Si hay problemas con que fronend_dev.php no puede abrir el archivo para hacer logs entonces hay que darle un `chmod 777` a la carpeta log.
+
+2. Hay veces que limpiar la cache con `php symfony cc` soluciona el error 500.
